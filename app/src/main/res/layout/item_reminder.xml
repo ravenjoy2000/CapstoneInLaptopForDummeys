@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    app:strokeColor="@color/teal_700"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Medicine details -->
+        <TextView
+            android:id="@+id/tvMedDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Paracetamol - 500mg - 2x/day"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <!-- Reminder times -->
+        <TextView
+            android:id="@+id/tvMedTimes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8:00 AM, 8:00 PM"
+            android:textSize="14sp"
+            android:paddingTop="4dp"/>
+
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📅 Date"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"/>
+
+
+        <!-- Buttons row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="6dp">
+
+            <Button
+                android:id="@+id/btnCancelReminder"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancel ❌"
+                android:padding="6dp"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnMarkTaken"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mark as Taken ✅"
+                android:padding="6dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

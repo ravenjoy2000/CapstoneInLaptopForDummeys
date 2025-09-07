@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/white"
+    tools:context=".patient.ConsultationStart">
+
+    <!-- Card for Loading Section -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:indeterminate="true"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:id="@+id/waitingMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⏳ Please wait... Your doctor will call you shortly."
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:gravity="center" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Card for Payment Reminder -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#FFF3CD">
+
+        <TextView
+            android:id="@+id/paymentNotice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚠ Payment Reminder:\n\nThis app does not support online payments. You must pay for your consultation at the clinic's front desk.\n\nFailure to pay means you will NOT receive your medical log, medical certificate PDF, or other related records."
+            android:textSize="16sp"
+            android:textColor="@android:color/holo_red_dark"
+            android:gravity="center"
+            android:padding="16dp" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- Medical Log Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnMedicalLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📑 View Medical Log"
+        android:visibility="gone"
+        style="@style/Widget.MaterialComponents.Button"
+        android:padding="12dp"
+        app:cornerRadius="24dp"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        app:icon="@drawable/ic_background"
+        app:iconPadding="8dp"
+        app:iconTint="@android:color/white"
+        android:backgroundTint="@color/teal_700"
+        android:textColor="@android:color/white" />
+</LinearLayout>
